@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /mirror-delivery.html
+
+# Lote A 2026-12-22: superficie publica da Caracol Lab anunciada a robo.
+Sitemap: https://mkt.caracore.com.br/sitemap.xml
